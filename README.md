@@ -1,7 +1,7 @@
 # GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yeclimeric&show_icons=true&theme=radical&hide_border=true&bg_color=0,ff9ecd,ffc2e0&title_color=ffffff&text_color=5c1046&icon_color=ffffff" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yeclimeric&theme=rose_pine" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=yeclimeric&hide_border=true&background=FFF0F7&ring=F06EA9&fire=FF6FB5&currStreakLabel=D6338F" alt="streak stats" />
 </div>
 
